@@ -55,6 +55,7 @@ Anthropic 生产数据：**+90.2% 但 15× token；token 预算解释 80% 的结
 
 - [NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) — 920★ — 依赖门控任务 DAG + 原子认领 + 断点续跑
 - Claude Code subagents（[文档](https://code.claude.com/docs/en/sub-agents)）— 工具白名单、按 Agent 路由模型、worktree 隔离、并发上限 20
+- [ProPR](https://github.com/integry/propr) — 52★ — 自托管的编码 Agent 编排工具，使用独立的 Docker 容器和 Git worktree 并行处理 GitHub Issue，并提交 Pull Request 供审核。
 
 ## 🛠️ 参考实现
 
