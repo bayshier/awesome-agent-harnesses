@@ -83,6 +83,7 @@ From light (process) to heavy (microVM, cloud):
 - Anthropic's multi-agent research system ([post](https://www.anthropic.com/engineering/built-multi-agent-research-system)) — orchestrator-worker in production: **+90.2% over single-agent, ~15× tokens; token budget explains 80% of outcome variance.**
 - [NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) — 920★ — captain-led teams, dependency-gated task DAG with atomic claiming, durable state, cold-restart.
 - Claude Code subagents ([docs](https://code.claude.com/docs/en/sub-agents)) — tool allowlists, model routing per agent, worktree isolation, 3-layer depth, cap 20 concurrent.
+- [ProPR](https://github.com/integry/propr) — 52★ — Self-hosted coding-agent orchestration that runs GitHub issues in parallel, isolates each task in a Docker container and Git worktree, and opens pull requests for review.
 - Named failure modes to design against: duplicate work from vague task specs; agents distracting each other; infinite searches; *50 subagents for a simple question*; the "telephone game" (fix: filesystem artifacts, not context).
 
 ## 🛠️ Reference Implementations

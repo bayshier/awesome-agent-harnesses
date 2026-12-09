@@ -48,6 +48,7 @@
 ## 🐜 マルチエージェント
 
 Anthropic 本番データ：**+90.2%、ただし 15× トークン**。トークン予算が結果分散の 80% を説明。
+- [ProPR](https://github.com/integry/propr) — 52★ — セルフホスト型のコーディングエージェント管理ツール。タスクごとに Docker コンテナと Git worktree を分離し、GitHub Issue を並列処理してレビュー用の Pull Request を作成。
 
 ## 🛠️ リファレンス実装
 
